@@ -21,7 +21,8 @@ Requirements
 
 1. Update Ubuntu
 
-```apt-get update && apt-get upgrade -y
+```
+apt-get update && apt-get upgrade -y
 ```
 
 2. Install Desktop and noVNC
