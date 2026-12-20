@@ -21,11 +21,14 @@ Requirements
 
 1. Update Ubuntu
 
-```apt-get update && apt-get upgrade -y```
+```apt-get update && apt-get upgrade -y
+```
 
 2. Install Desktop and noVNC
 
-```apt-get install -y xfce4 xfce4-goodies tigervnc-standalone-server novnc websockify dbus-x11```
+```
+apt-get install -y xfce4 xfce4-goodies tigervnc-standalone-server novnc websockify dbus-x11
+```
 
 3. Configure XFCE
 
@@ -43,23 +46,31 @@ chmod +x /root/.vnc/xstartup
 
 4. Set VNC Password
 
-```vncpasswd```
+```
+vncpasswd
+```
 
 Create your own VNC password.
 
 5. Start VNC Desktop
 
-```vncserver :1 -localhost yes -geometry 1280x800 -depth 24```
+```
+vncserver :1 -localhost yes -geometry 1280x800 -depth 24
+```
 
 6. Install Firefox
 
-```apt-get install -y firefox```
+```
+apt-get install -y firefox
+```
 
 If the package is unavailable, check Ubuntu's Firefox Snap package availability.
 
 7. Start noVNC
 
-```websockify --web=/usr/share/novnc/ 6080 localhost:5901```
+```
+websockify --web=/usr/share/novnc/ 6080 localhost:5901
+```
 
 8. Access Desktop
 
